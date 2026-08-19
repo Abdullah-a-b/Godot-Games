@@ -1,0 +1,631 @@
+[gd_scene load_steps=30 format=3 uid="uid://def18oo8mbjmi"]
+
+[ext_resource type="Script" path="res://scripts/instructions.gd" id="1_cricm"]
+[ext_resource type="FontFile" uid="uid://bswqj78s6ctgk" path="res://Addition/Down Hill.ttf" id="1_fjdb0"]
+[ext_resource type="AudioStream" uid="uid://bjk0np7gx5wrg" path="res://Audio/057997_writing_marker_1-2aif-89929.mp3" id="2_30cux"]
+[ext_resource type="AudioStream" uid="uid://di002n8g6bxq8" path="res://Audio/dramatic-scene-separation-melancholy-demo-version-159310.mp3" id="4_tg4nc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_0l0qw"]
+font = ExtResource("1_fjdb0")
+font_size = 100
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_bx610"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [""]
+}
+
+[sub_resource type="Animation" id="Animation_ovnh1"]
+resource_name = "eighth"
+length = 4.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 4, 4.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["", "Y", "Yo", "You", "You ", "You A", "You Ar", "You Are", "You Are ", "You Are T", "You Are Th", "You Are The", "You Are The ", "You Are The L", "You Are The La", "You Are The Las", "You Are The Last", "You Are The Last ", "You Are The Last S", "You Are The Last Su", "You Are The Last Sur", "You Are The Last Surv", "You Are The Last Survi", "You Are The Last Surviv", "You Are The Last Surviva", "You Are The Last Survival", "You Are The Last Survival ", "You Are The Last Survival I", "You Are The Last Survival In", "You Are The Last Survival In ", "You Are The Last Survival In T", "You Are The Last Survival In Th", "You Are The Last Survival In Thi", "You Are The Last Survival In This", "You Are The Last Survival In This ", "You Are The Last Survival In This I", "You Are The Last Survival In This Is", "You Are The Last Survival In This Isl", "You Are The Last Survival In This Isla", "You Are The Last Survival In This Islan", "You Are The Last Survival In This Island", "You Are The Last Survival In This Island."]
+}
+
+[sub_resource type="Animation" id="Animation_gsxgr"]
+resource_name = "fifth"
+length = 1.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["", "T", "Th", "The", "Ther", "There", "There ", "There A", "There Ar", "There Are", "There Are ", "There Are Z", "There Are Zo", "There Are Zom", "There Are Zomb", "There Are Zombi", "There Are Zombie", "There Are Zombies", "There Are Zombies."]
+}
+
+[sub_resource type="Animation" id="Animation_6rfm6"]
+resource_name = "nd"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label2:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["", "Y", "Yo", "You", "You ", "You H", "You Ha", "You Hav", "You Have", "You Have ", "You Have 3", "You Have 3 ", "You Have 3 M", "You Have 3 Mi", "You Have 3 Min", "You Have 3 Minu", "You Have 3 Minut", "You Have 3 Minute", "You Have 3 Minutes", "You Have 3 Minutes ", "You Have 3 Minutes T", "You Have 3 Minutes To", "You Have 3 Minutes To ", "You Have 3 Minutes To S", "You Have 3 Minutes To Su", "You Have 3 Minutes To Sur", "You Have 3 Minutes To Surv", "You Have 3 Minutes To Survi", "You Have 3 Minutes To Surviv", "You Have 3 Minutes To Survive", "You Have 3 Minutes To Survive."]
+}
+
+[sub_resource type="Animation" id="Animation_1jpuj"]
+resource_name = "nineth"
+length = 3.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3, 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["", "T", "Th", "The", "Ther", "There", "There ", "There I", "There Is", "There Is ", "There Is A", "There Is A ", "There Is A H", "There Is A He", "There Is A Hel", "There Is A Heli", "There Is A Helic", "There Is A Helico", "There Is A Helicop", "There Is A Helicopt", "There Is A Helicopte", "There Is A Helicopter", "There Is A Helicopter ", "There Is A Helicopter C", "There Is A Helicopter Co", "There Is A Helicopter Com", "There Is A Helicopter Comi", "There Is A Helicopter Comin", "There Is A Helicopter Coming", "There Is A Helicopter Coming ", "There Is A Helicopter Coming F", "There Is A Helicopter Coming Fo", "There Is A Helicopter Coming For", "There Is A Helicopter Coming For ", "There Is A Helicopter Coming For Y", "There Is A Helicopter Coming For Yo", "There Is A Helicopter Coming For You", "There Is A Helicopter Coming For You."]
+}
+
+[sub_resource type="Animation" id="Animation_fjhlg"]
+resource_name = "rd"
+length = 1.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label3:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["", "H", "He", "Her", "Here", "Here ", "Here T", "Here To", "Here To ", "Here To M", "Here To Mo", "Here To Mov", "Here To Move", "Here To Move."]
+}
+
+[sub_resource type="Animation" id="Animation_ogq40"]
+resource_name = "seventh"
+length = 2.9
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 2, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["", "W", "We", "Wel", "Welc", "Welco", "Welcom", "Welcome", "Welcome ", "Welcome T", "Welcome To", "Welcome To ", "Welcome To T", "Welcome To Th", "Welcome To The", "Welcome To The ", "Welcome To The S", "Welcome To The Su", "Welcome To The Sur", "Welcome To The Surv", "Welcome To The Survi", "Welcome To The Surviv", "Welcome To The Surviva", "Welcome To The Survival", "Welcome To The Survival ", "Welcome To The Survival G", "Welcome To The Survival Ga", "Welcome To The Survival Gam", "Welcome To The Survival Game", "Welcome To The Survival Game."]
+}
+
+[sub_resource type="Animation" id="Animation_lpp5f"]
+resource_name = "sixth"
+length = 1.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["", "Y", "Yo", "You", "You ", "You C", "You Ca", "You Can", "You Can ", "You Can K", "You Can Ki", "You Can Kil", "You Can Kill", "You Can Kill ", "You Can Kill T", "You Can Kill Th", "You Can Kill The", "You Can Kill Them", "You Can Kill Them."]
+}
+
+[sub_resource type="Animation" id="Animation_oma70"]
+resource_name = "st"
+length = 1.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["", "T", "Tr", "Try", "Try ", "Try T", "Try To", "Try To ", "Try To S", "Try To Su", "Try To Sur", "Try To Surv", "Try To Survi", "Try To Surviv", "Try To Survive", "Try To Survive."]
+}
+
+[sub_resource type="Animation" id="Animation_trcuf"]
+resource_name = "th"
+length = 1.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label4:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["", "H", "He", "Her", "Here", "Here ", "Here T", "Here To", "Here To ", "Here To S", "Here To Sh", "Here To Sho", "Here To Shoo", "Here To Shoot", "Here To Shoot."]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_65srq"]
+_data = {
+"RESET": SubResource("Animation_bx610"),
+"eighth": SubResource("Animation_ovnh1"),
+"fifth": SubResource("Animation_gsxgr"),
+"nd": SubResource("Animation_6rfm6"),
+"nineth": SubResource("Animation_1jpuj"),
+"rd": SubResource("Animation_fjhlg"),
+"seventh": SubResource("Animation_ogq40"),
+"sixth": SubResource("Animation_lpp5f"),
+"st": SubResource("Animation_oma70"),
+"th": SubResource("Animation_trcuf")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6uxof"]
+bg_color = Color(0.627451, 0.313726, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hub2r"]
+bg_color = Color(0.627451, 0.313726, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jqfkk"]
+bg_color = Color(0, 0.8, 0.8, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6bqqg"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pt16o"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ap0ba"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jhn6y"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wxq1y"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_off41"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mpcj8"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_svle5"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jn2hl"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7a61a"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="Instructions" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cricm")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.490196)
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -39.0
+offset_bottom = 39.0
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_0l0qw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -39.0
+offset_bottom = 39.0
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = SubResource("LabelSettings_0l0qw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -350.0
+offset_right = 550.0
+offset_bottom = -265.0
+grow_vertical = 0
+label_settings = SubResource("LabelSettings_0l0qw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -550.0
+offset_top = -330.0
+offset_bottom = -245.0
+grow_horizontal = 0
+grow_vertical = 0
+label_settings = SubResource("LabelSettings_0l0qw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+speed_scale = 0.7
+libraries = {
+"": SubResource("AnimationLibrary_65srq")
+}
+
+[node name="LableSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_30cux")
+volume_db = 24.0
+pitch_scale = 0.9
+
+[node name="Music" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_tg4nc")
+volume_db = 7.0
+
+[node name="Done" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 100.0
+offset_right = -70.0
+offset_bottom = 220.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_fjdb0")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_6uxof")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hub2r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqfkk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_6bqqg")
+text = "Done"
+
+[node name="Next7" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 100.0
+offset_right = -70.0
+offset_bottom = 220.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_fjdb0")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_6uxof")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hub2r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqfkk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_pt16o")
+text = "Next"
+
+[node name="Next6" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 100.0
+offset_right = -70.0
+offset_bottom = 220.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_fjdb0")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_6uxof")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hub2r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqfkk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_ap0ba")
+text = "Next"
+
+[node name="Next5" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 100.0
+offset_right = -70.0
+offset_bottom = 220.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_fjdb0")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_6uxof")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hub2r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqfkk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_jhn6y")
+text = "Next"
+
+[node name="Next8" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 100.0
+offset_right = -70.0
+offset_bottom = 220.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_fjdb0")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_6uxof")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hub2r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqfkk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_wxq1y")
+text = "Next"
+
+[node name="Next4" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 100.0
+offset_right = -70.0
+offset_bottom = 220.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_fjdb0")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_6uxof")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hub2r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqfkk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_off41")
+text = "Next"
+
+[node name="Next3" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 100.0
+offset_right = -70.0
+offset_bottom = 220.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_fjdb0")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_6uxof")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hub2r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqfkk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_mpcj8")
+text = "Next"
+
+[node name="Next2" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 100.0
+offset_right = -70.0
+offset_bottom = 220.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_fjdb0")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_6uxof")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hub2r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqfkk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_svle5")
+text = "Next"
+
+[node name="Next" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -320.0
+offset_top = 100.0
+offset_right = -70.0
+offset_bottom = 220.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_fjdb0")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_6uxof")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hub2r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqfkk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_jn2hl")
+text = "Next"
+
+[node name="skip" type="Button" parent="."]
+layout_mode = 1
+offset_left = 75.0
+offset_top = 100.0
+offset_right = 325.0
+offset_bottom = 220.0
+theme_override_fonts/font = ExtResource("1_fjdb0")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_6uxof")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hub2r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jqfkk")
+theme_override_styles/focus = SubResource("StyleBoxFlat_7a61a")
+text = "Skip"
+
+[connection signal="pressed" from="Done" to="." method="_on_done_pressed"]
+[connection signal="pressed" from="Next7" to="." method="_on_next_7_pressed"]
+[connection signal="pressed" from="Next6" to="." method="_on_next_6_pressed"]
+[connection signal="pressed" from="Next5" to="." method="_on_next_5_pressed"]
+[connection signal="pressed" from="Next8" to="." method="_on_next_8_pressed"]
+[connection signal="pressed" from="Next4" to="." method="_on_next_4_pressed"]
+[connection signal="pressed" from="Next3" to="." method="_on_next_3_pressed"]
+[connection signal="pressed" from="Next2" to="." method="_on_next_2_pressed"]
+[connection signal="pressed" from="Next" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="skip" to="." method="_on_skip_pressed"]

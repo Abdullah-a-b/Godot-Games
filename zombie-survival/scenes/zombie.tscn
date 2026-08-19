@@ -1,0 +1,249 @@
+[gd_scene load_steps=62 format=3 uid="uid://ckjob3riudo2h"]
+
+[ext_resource type="Script" path="res://scripts/Zombie.gd" id="1_yu6rm"]
+[ext_resource type="Texture2D" uid="uid://misto16acdo" path="res://zombiefiles/png/male/Idle (1).png" id="2_kbtey"]
+[ext_resource type="PackedScene" uid="uid://bwcneice14lw3" path="res://scenes/hit_box.tscn" id="3_75r13"]
+[ext_resource type="AudioStream" uid="uid://c0f1xk40neuly" path="res://Audio/zombie-packclean_record.wav" id="4_f1yjb"]
+[ext_resource type="AudioStream" uid="uid://20nrmggu2c4b" path="res://Audio/zombie-moan-44932.mp3" id="5_3vmwe"]
+[ext_resource type="AudioStream" uid="uid://cj1mrhu2fxor1" path="res://Audio/zombie-packclean-record-70768.wav" id="6_k4b5d"]
+[ext_resource type="Texture2D" uid="uid://bmo4d73vx43ex" path="res://Img/healthbar.png" id="7_h1pwu"]
+[ext_resource type="Texture2D" uid="uid://c3x3y3y6258ns" path="res://Img/health.png" id="8_30b7q"]
+[ext_resource type="Texture2D" uid="uid://dne7u584fbhhb" path="res://zombiefiles/png/male/Attack (1).png" id="9_0e5vw"]
+[ext_resource type="Texture2D" uid="uid://b24xiup2qmjxt" path="res://zombiefiles/png/male/Attack (2).png" id="10_nn470"]
+[ext_resource type="Texture2D" uid="uid://bl3tk56wvismo" path="res://zombiefiles/png/male/Attack (3).png" id="11_awv88"]
+[ext_resource type="Texture2D" uid="uid://40dux2xn2sna" path="res://zombiefiles/png/male/Attack (4).png" id="12_cqurt"]
+[ext_resource type="Texture2D" uid="uid://vjg26y8gmmjt" path="res://zombiefiles/png/male/Attack (5).png" id="13_m64hs"]
+[ext_resource type="Texture2D" uid="uid://cm5xj3igyvwlm" path="res://zombiefiles/png/male/Attack (6).png" id="14_v6ujw"]
+[ext_resource type="Texture2D" uid="uid://ds1bh1iw8hgdm" path="res://zombiefiles/png/male/Attack (7).png" id="15_a1c28"]
+[ext_resource type="Texture2D" uid="uid://lh1iaw5y781k" path="res://zombiefiles/png/male/Attack (8).png" id="16_s3veu"]
+[ext_resource type="Texture2D" uid="uid://bg0w1ixqatihr" path="res://zombiefiles/png/male/Dead (1).png" id="17_8kqys"]
+[ext_resource type="Texture2D" uid="uid://cbltfv4qmpfcf" path="res://zombiefiles/png/male/Dead (2).png" id="18_8vvsd"]
+[ext_resource type="Texture2D" uid="uid://kysqev2203vg" path="res://zombiefiles/png/male/Dead (3).png" id="19_06627"]
+[ext_resource type="Texture2D" uid="uid://b8lxo76ikorun" path="res://zombiefiles/png/male/Dead (4).png" id="20_tbpeu"]
+[ext_resource type="Texture2D" uid="uid://sr0u8j566obx" path="res://zombiefiles/png/male/Dead (5).png" id="21_8wfkg"]
+[ext_resource type="Texture2D" uid="uid://bk2afbps6pkxw" path="res://zombiefiles/png/male/Dead (6).png" id="22_3cvmv"]
+[ext_resource type="Texture2D" uid="uid://d0pfb21qxiwy7" path="res://zombiefiles/png/male/Dead (7).png" id="23_mnqnr"]
+[ext_resource type="Texture2D" uid="uid://c2bb687uha5q2" path="res://zombiefiles/png/male/Dead (8).png" id="24_7ior6"]
+[ext_resource type="Texture2D" uid="uid://b1djxejhporw6" path="res://zombiefiles/png/male/Dead (9).png" id="25_saosu"]
+[ext_resource type="Texture2D" uid="uid://deeyknxluur4w" path="res://zombiefiles/png/male/Dead (10).png" id="26_qjhqo"]
+[ext_resource type="Texture2D" uid="uid://dhyge07owjppq" path="res://zombiefiles/png/male/Dead (11).png" id="27_gy4u2"]
+[ext_resource type="Texture2D" uid="uid://b3fucgej7vooa" path="res://zombiefiles/png/male/Dead (12).png" id="28_i6pgr"]
+[ext_resource type="Texture2D" uid="uid://dgmagjfcwv3o6" path="res://zombiefiles/png/male/Idle (2).png" id="29_e6clf"]
+[ext_resource type="Texture2D" uid="uid://dybkqxmbf6712" path="res://zombiefiles/png/male/Idle (3).png" id="30_63ygv"]
+[ext_resource type="Texture2D" uid="uid://8rp1wq15x1th" path="res://zombiefiles/png/male/Idle (4).png" id="31_5ciu4"]
+[ext_resource type="Texture2D" uid="uid://3mc3qa3fubqp" path="res://zombiefiles/png/male/Idle (5).png" id="32_blupb"]
+[ext_resource type="Texture2D" uid="uid://clsgbyww8gafl" path="res://zombiefiles/png/male/Idle (6).png" id="33_4sqoy"]
+[ext_resource type="Texture2D" uid="uid://dynqbglxuc2kv" path="res://zombiefiles/png/male/Idle (7).png" id="34_g1q4x"]
+[ext_resource type="Texture2D" uid="uid://dhgduf0o5y0mb" path="res://zombiefiles/png/male/Idle (8).png" id="35_hge1e"]
+[ext_resource type="Texture2D" uid="uid://b884unp0s6ria" path="res://zombiefiles/png/male/Idle (9).png" id="36_lnjiu"]
+[ext_resource type="Texture2D" uid="uid://b88wkmsr8uvbh" path="res://zombiefiles/png/male/Idle (10).png" id="37_emc7t"]
+[ext_resource type="Texture2D" uid="uid://b8r0f1d35ihf4" path="res://zombiefiles/png/male/Idle (11).png" id="38_vanfk"]
+[ext_resource type="Texture2D" uid="uid://cidoopniw0ksm" path="res://zombiefiles/png/male/Idle (12).png" id="39_ntfa8"]
+[ext_resource type="Texture2D" uid="uid://b7s7lw7pbdmyn" path="res://zombiefiles/png/male/Idle (13).png" id="40_fwgtr"]
+[ext_resource type="Texture2D" uid="uid://byu1cagtk3sap" path="res://zombiefiles/png/male/Idle (14).png" id="41_k05em"]
+[ext_resource type="Texture2D" uid="uid://bg0ghxrmad7mc" path="res://zombiefiles/png/male/Idle (15).png" id="42_8ta5m"]
+[ext_resource type="Texture2D" uid="uid://cliyyj1vr5bog" path="res://zombiefiles/png/male/Walk (1).png" id="43_cxuf7"]
+[ext_resource type="Texture2D" uid="uid://d01hqcs26rdal" path="res://zombiefiles/png/male/Walk (2).png" id="44_6aylv"]
+[ext_resource type="Texture2D" uid="uid://dnr4yg0wvgpbt" path="res://zombiefiles/png/male/Walk (3).png" id="45_vl3uv"]
+[ext_resource type="Texture2D" uid="uid://ckx34joclqqkh" path="res://zombiefiles/png/male/Walk (4).png" id="46_0q4af"]
+[ext_resource type="Texture2D" uid="uid://b55k7tj8ys0qj" path="res://zombiefiles/png/male/Walk (5).png" id="47_uuate"]
+[ext_resource type="Texture2D" uid="uid://cls288iuo2ixd" path="res://zombiefiles/png/male/Walk (6).png" id="48_c7mgx"]
+[ext_resource type="Texture2D" uid="uid://cjo3qjrjcfj8x" path="res://zombiefiles/png/male/Walk (7).png" id="49_1l5dy"]
+[ext_resource type="Texture2D" uid="uid://cqtoxuktl7dty" path="res://zombiefiles/png/male/Walk (8).png" id="50_l023b"]
+[ext_resource type="Texture2D" uid="uid://dgbbsimh2tey8" path="res://zombiefiles/png/male/Walk (9).png" id="51_p1p6k"]
+[ext_resource type="Texture2D" uid="uid://bl70ffdoq8mxm" path="res://zombiefiles/png/male/Walk (10).png" id="52_cejbb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yfw5g"]
+size = Vector2(15, 17)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4kg7r"]
+size = Vector2(15, 17)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ayp7m"]
+size = Vector2(15, 17)
+
+[sub_resource type="Animation" id="Animation_sm70s"]
+resource_name = "Attack"
+length = 0.7
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("9_0e5vw"), ExtResource("10_nn470"), ExtResource("11_awv88"), ExtResource("12_cqurt"), ExtResource("13_m64hs"), ExtResource("14_v6ujw"), ExtResource("15_a1c28"), ExtResource("16_s3veu")]
+}
+
+[sub_resource type="Animation" id="Animation_oh6tt"]
+resource_name = "Die"
+length = 1.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("17_8kqys"), ExtResource("18_8vvsd"), ExtResource("19_06627"), ExtResource("20_tbpeu"), ExtResource("21_8wfkg"), ExtResource("22_3cvmv"), ExtResource("23_mnqnr"), ExtResource("24_7ior6"), ExtResource("25_saosu"), ExtResource("26_qjhqo"), ExtResource("27_gy4u2"), ExtResource("28_i6pgr")]
+}
+
+[sub_resource type="Animation" id="Animation_nn6jf"]
+resource_name = "Idle"
+length = 1.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("2_kbtey"), ExtResource("29_e6clf"), ExtResource("30_63ygv"), ExtResource("31_5ciu4"), ExtResource("32_blupb"), ExtResource("33_4sqoy"), ExtResource("34_g1q4x"), ExtResource("35_hge1e"), ExtResource("36_lnjiu"), ExtResource("37_emc7t"), ExtResource("38_vanfk"), ExtResource("39_ntfa8"), ExtResource("40_fwgtr"), ExtResource("41_k05em"), ExtResource("42_8ta5m")]
+}
+
+[sub_resource type="Animation" id="Animation_8trxm"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_kbtey")]
+}
+
+[sub_resource type="Animation" id="Animation_ccc4k"]
+resource_name = "Walk"
+length = 0.9
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("43_cxuf7"), ExtResource("44_6aylv"), ExtResource("45_vl3uv"), ExtResource("46_0q4af"), ExtResource("47_uuate"), ExtResource("48_c7mgx"), ExtResource("49_1l5dy"), ExtResource("50_l023b"), ExtResource("51_p1p6k"), ExtResource("52_cejbb")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7nrer"]
+_data = {
+"Attack": SubResource("Animation_sm70s"),
+"Die": SubResource("Animation_oh6tt"),
+"Idle": SubResource("Animation_nn6jf"),
+"RESET": SubResource("Animation_8trxm"),
+"Walk": SubResource("Animation_ccc4k")
+}
+
+[node name="Zombie" type="CharacterBody2D" groups=["Zombie"]]
+collision_layer = 4
+collision_mask = 7
+script = ExtResource("1_yu6rm")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+scale = Vector2(0.35, 0.35)
+texture = ExtResource("2_kbtey")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 10)
+scale = Vector2(5, 8)
+shape = SubResource("RectangleShape2D_yfw5g")
+debug_color = Color(0, 0.6, 0.701961, 0.419608)
+
+[node name="Hurtbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 8
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox"]
+position = Vector2(0, 10)
+scale = Vector2(5, 8)
+shape = SubResource("RectangleShape2D_4kg7r")
+
+[node name="HitBox" parent="." instance=ExtResource("3_75r13")]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" parent="HitBox" index="0"]
+position = Vector2(0, 10)
+shape = SubResource("RectangleShape2D_ayp7m")
+
+[node name="DeathSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_f1yjb")
+volume_db = 10.0
+pitch_scale = 0.8
+bus = &"Sound FX"
+
+[node name="Zombie Sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_3vmwe")
+volume_db = 17.0
+pitch_scale = 0.75
+bus = &"Sound FX"
+
+[node name="HitSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_k4b5d")
+volume_db = 10.0
+pitch_scale = 0.6
+bus = &"Sound FX"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HealthBar" type="TextureProgressBar" parent="Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -50.0
+offset_top = -90.0
+offset_right = -18.0
+offset_bottom = -82.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(3, 3)
+value = 50.0
+texture_over = ExtResource("7_h1pwu")
+texture_progress = ExtResource("8_30b7q")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_7nrer")
+}
+
+[node name="RayCast2D" type="RayCast2D" parent="."]
+rotation = -1.5708
+scale = Vector2(60, 2.5)
+collision_mask = 2
+
+[node name="HitTimer" type="Timer" parent="."]
+wait_time = 0.25
+one_shot = true
+
+[connection signal="area_entered" from="Hurtbox" to="." method="_on_Hurtbox_area_entered"]
+[connection signal="timeout" from="HitTimer" to="." method="_on_hit_timer_timeout"]
+
+[editable path="HitBox"]

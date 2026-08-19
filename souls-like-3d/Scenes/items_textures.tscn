@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://0y5go7oqejve"]
+
+[ext_resource type="PackedScene" uid="uid://dp73xmmq2pu0v" path="res://Scenes/item_snapshots.tscn" id="1_p4oq4"]
+[ext_resource type="ArrayMesh" uid="uid://moodv3x34gy5" path="res://Assets/KayKit_Adventurers_1.0_FREE/Meshes/shield_badge.mesh" id="2_uyi08"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_mnedv"]
+viewport_path = NodePath(".")
+
+[node name="ItemsTextures" type="Node3D"]
+
+[node name="ItemSnapshots" parent="." instance=ExtResource("1_p4oq4")]
+mesh_to_snapshot = ExtResource("2_uyi08")
+snapshot_name = "shield_badge"
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("ViewportTexture_mnedv")

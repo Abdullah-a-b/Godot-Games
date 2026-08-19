@@ -1,0 +1,1376 @@
+[gd_scene load_steps=64 format=3 uid="uid://b6xf8yxhu7cj4"]
+
+[ext_resource type="Script" path="res://scripts/main.gd" id="1_3gyr8"]
+[ext_resource type="Texture2D" uid="uid://bnom3pg5nqn1l" path="res://Img/—Pngtree—blue carbon background with sport_1200848.jpg" id="1_oga3e"]
+[ext_resource type="FontFile" uid="uid://bswqj78s6ctgk" path="res://Addition/Down Hill.ttf" id="2_7d3mg"]
+[ext_resource type="AudioStream" uid="uid://dgny356wfxug5" path="res://Audio/amen-break-no-copyright-remake-120bpm-25924.mp3" id="3_acqy0"]
+[ext_resource type="Texture2D" uid="uid://bc4ltbunq1rbo" path="res://Img/Play-button-icon-in-yellow-color-on-transparent-background-PNG.png" id="5_ab2e2"]
+[ext_resource type="Texture2D" uid="uid://qkwo1vss88wu" path="res://Img/store-2017.svg" id="5_f2pds"]
+[ext_resource type="Texture2D" uid="uid://cvq4gewd4kx61" path="res://Img/back-button.png" id="5_m7fx2"]
+[ext_resource type="Texture2D" uid="uid://bh8yv7s2nh8vc" path="res://Img/two-coins.svg" id="5_q07te"]
+[ext_resource type="PackedScene" uid="uid://cqtsvllpalvhi" path="res://scenes/shop.tscn" id="6_xoyv1"]
+[ext_resource type="Shader" path="res://Addition/progressbar.gdshader" id="8_gp8dn"]
+[ext_resource type="Texture2D" uid="uid://cy8uyexvvqyaw" path="res://Img/list.svg" id="11_n7myg"]
+[ext_resource type="PackedScene" uid="uid://mdmcurjegpqi" path="res://scenes/setting_panel.tscn" id="12_fny7g"]
+[ext_resource type="Script" path="res://scripts/audio_setting.gd" id="13_gh6gx"]
+[ext_resource type="FontFile" uid="uid://dcvh6e0kh4b3i" path="res://Addition/ChiKareGo2.ttf" id="14_dyegf"]
+[ext_resource type="AudioStream" uid="uid://dc7bklucj8dmt" path="res://Audio/aa.mp3" id="15_kr4es"]
+[ext_resource type="Script" path="res://scripts/video_setting.gd" id="16_48bvc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pste4"]
+bg_color = Color(0, 0.411765, 1, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 10
+shadow_offset = Vector2(-5, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dcywm"]
+bg_color = Color(0.745098, 0.411765, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="InputEventPanGesture" id="InputEventPanGesture_8ston"]
+
+[sub_resource type="Shortcut" id="Shortcut_d0u0d"]
+events = [SubResource("InputEventPanGesture_8ston")]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v27l7"]
+bg_color = Color(0, 1, 1, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4x8p8"]
+bg_color = Color(0.745098, 0.411765, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wl7gg"]
+bg_color = Color(0.745098, 0.411765, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="LabelSettings" id="LabelSettings_qnhy0"]
+font = ExtResource("2_7d3mg")
+font_size = 50
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 10
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(5, 5)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ygfhv"]
+shader = ExtResource("8_gp8dn")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fqxjv"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nedmy"]
+bg_color = Color(0, 0.6, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="LabelSettings" id="LabelSettings_4k07v"]
+line_spacing = 5.0
+font = ExtResource("2_7d3mg")
+font_size = 50
+
+[sub_resource type="LabelSettings" id="LabelSettings_ahiou"]
+line_spacing = 10.0
+font = ExtResource("2_7d3mg")
+font_size = 50
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6lgb"]
+bg_color = Color(0, 0.588235, 0.411765, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 10
+shadow_offset = Vector2(5, 5)
+
+[sub_resource type="LabelSettings" id="LabelSettings_20ixf"]
+font = ExtResource("2_7d3mg")
+font_size = 60
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_46lle"]
+bg_color = Color(0.882353, 0.803922, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 1)
+shadow_size = 10
+shadow_offset = Vector2(5, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7rtx7"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="LabelSettings" id="LabelSettings_hmbq5"]
+font = ExtResource("2_7d3mg")
+font_size = 70
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 10
+shadow_color = Color(0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_kv4ba"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Control/Panel:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Control/Panel/Label:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Control:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ProgressBar:value")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("ProgressBar:max_value")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [23000.0]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("SettingPanel:size")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(150, 200)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("SettingPanel:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("SettingPanel:visible")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton/VideoButton:visible")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton2/AudioButton:visible")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton:modulate")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton2:modulate")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton/VideoButton:disabled")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton2/AudioButton:disabled")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_44fmj"]
+resource_name = "close_setting"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingPanel:size")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(200, 400), Vector2(200, 400)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SettingPanel:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SettingPanel:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton/VideoButton:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton2/AudioButton:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton2:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton/VideoButton:disabled")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton2/AudioButton:disabled")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.1),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="Animation" id="Animation_jv853"]
+resource_name = "level_up"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Control/Panel:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.4, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Control/Panel/Label:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.2, 0.3, 0.4, 0.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Control:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="Animation" id="Animation_paogc"]
+resource_name = "open_setting"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SettingPanel:size")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(200, 400), Vector2(200, 400)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SettingPanel:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SettingPanel:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.05),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton/VideoButton:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton2/AudioButton:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton2:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton/VideoButton:disabled")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0.1, 0.2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("SettingPanel/MarginContainer/VBoxContainer/SettingButton2/AudioButton:disabled")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5ieib"]
+_data = {
+"RESET": SubResource("Animation_kv4ba"),
+"close_setting": SubResource("Animation_44fmj"),
+"level_up": SubResource("Animation_jv853"),
+"open_setting": SubResource("Animation_paogc")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_gm8ss"]
+font = ExtResource("2_7d3mg")
+font_size = 70
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 10
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(5, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_32p26"]
+bg_color = Color(0.745098, 0.411765, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o8qk8"]
+bg_color = Color(0.745098, 0.411765, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yf1rq"]
+bg_color = Color(0.745098, 0.411765, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wixxh"]
+bg_color = Color(0.745098, 0.411765, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_owvuw"]
+bg_color = Color(0.101961, 0.192157, 0.356863, 0.741176)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.345098, 0.392157, 0.698039, 1)
+border_blend = true
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+shadow_size = 22
+shadow_offset = Vector2(0, 16)
+
+[sub_resource type="LabelSettings" id="LabelSettings_edqys"]
+font = ExtResource("2_7d3mg")
+font_size = 40
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(8, 8)
+
+[sub_resource type="LabelSettings" id="LabelSettings_rilyx"]
+font = ExtResource("14_dyegf")
+font_size = 35
+
+[sub_resource type="LabelSettings" id="LabelSettings_i78ty"]
+font = ExtResource("14_dyegf")
+font_size = 35
+
+[sub_resource type="LabelSettings" id="LabelSettings_d23wb"]
+font = ExtResource("14_dyegf")
+font_size = 35
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_am4ns"]
+bg_color = Color(0.176471, 0.337255, 0.623529, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lw3nw"]
+bg_color = Color(0.384314, 0.54902, 0.847059, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sjyf4"]
+bg_color = Color(0.654902, 0.705882, 0.792157, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fbu1i"]
+bg_color = Color(0.176471, 0.337255, 0.623529, 0)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5l8n1"]
+bg_color = Color(0.101961, 0.192157, 0.356863, 0.741176)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.345098, 0.392157, 0.698039, 1)
+border_blend = true
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+shadow_size = 22
+shadow_offset = Vector2(0, 16)
+
+[sub_resource type="LabelSettings" id="LabelSettings_06ugt"]
+font = ExtResource("2_7d3mg")
+font_size = 40
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(8, 8)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4baha"]
+font = ExtResource("14_dyegf")
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_sn7x7"]
+font = ExtResource("14_dyegf")
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_d8tn1"]
+font = ExtResource("14_dyegf")
+font_size = 40
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ymsl"]
+bg_color = Color(1, 0, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_43ldi"]
+bg_color = Color(0.176471, 0.337255, 0.623529, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gxsnp"]
+bg_color = Color(0.384314, 0.54902, 0.847059, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ovbae"]
+bg_color = Color(0.654902, 0.705882, 0.792157, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5g0xx"]
+bg_color = Color(0.176471, 0.337255, 0.623529, 0)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Main" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3gyr8")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_oga3e")
+expand_mode = 1
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -780.0
+offset_right = -220.0
+offset_bottom = 195.0
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pste4")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_acqy0")
+volume_db = 3.0
+
+[node name="ButtonPlay" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -440.0
+offset_top = -190.0
+offset_right = -110.0
+offset_bottom = -40.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_7d3mg")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_dcywm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_dcywm")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dcywm")
+theme_override_styles/focus = SubResource("StyleBoxFlat_dcywm")
+shortcut = SubResource("Shortcut_d0u0d")
+
+[node name="Play-button-icon-in-yellow-color-on-transparent-background-png" type="Sprite2D" parent="ButtonPlay"]
+position = Vector2(165, 74)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("5_ab2e2")
+
+[node name="ButtonBack" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_top = -226.0
+offset_right = 320.0
+grow_vertical = 0
+theme_override_fonts/font = ExtResource("2_7d3mg")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_v27l7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_v27l7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_v27l7")
+theme_override_styles/focus = SubResource("StyleBoxFlat_v27l7")
+icon = ExtResource("5_m7fx2")
+icon_alignment = 1
+expand_icon = true
+
+[node name="ButtonShop" type="Button" parent="."]
+layout_mode = 1
+offset_left = 20.0
+offset_top = 415.0
+offset_right = 210.0
+offset_bottom = 585.0
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_disabled_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_7d3mg")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_4x8p8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wl7gg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_4x8p8")
+theme_override_styles/focus = SubResource("StyleBoxFlat_4x8p8")
+icon = ExtResource("5_f2pds")
+clip_text = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Label" type="Label" parent="ButtonShop"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -8.0
+offset_bottom = 78.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Shop"
+label_settings = SubResource("LabelSettings_qnhy0")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+material = SubResource("ShaderMaterial_ygfhv")
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -750.0
+offset_top = 60.0
+offset_right = -250.0
+offset_bottom = 140.0
+grow_horizontal = 0
+theme_override_styles/background = SubResource("StyleBoxFlat_fqxjv")
+theme_override_styles/fill = SubResource("StyleBoxFlat_nedmy")
+max_value = 23000.0
+show_percentage = false
+
+[node name="ex_label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -520.0
+offset_top = 145.0
+offset_right = -20.0
+offset_bottom = 188.0
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "ex: 0"
+label_settings = SubResource("LabelSettings_4k07v")
+vertical_alignment = 1
+
+[node name="max_ex_label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -530.0
+offset_top = 13.0
+offset_right = -30.0
+offset_bottom = 56.0
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "max_ex: 0"
+label_settings = SubResource("LabelSettings_ahiou")
+vertical_alignment = 1
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 690.0
+offset_bottom = 90.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_l6lgb")
+
+[node name="username_label" type="Label" parent="PanelContainer"]
+layout_mode = 2
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "UserName: Abdullah"
+label_settings = SubResource("LabelSettings_20ixf")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="level_label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -440.0
+offset_top = 60.0
+offset_right = -289.0
+offset_bottom = 103.0
+grow_horizontal = 0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "level: 8"
+label_settings = SubResource("LabelSettings_ahiou")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="panelCoin" type="Panel" parent="."]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 100.0
+offset_right = 550.0
+offset_bottom = 250.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_46lle")
+
+[node name="Panel" type="Panel" parent="panelCoin"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 15.0
+offset_right = 140.0
+offset_bottom = 135.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_7rtx7")
+
+[node name="TextureRect" type="TextureRect" parent="panelCoin/Panel"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 110.0
+offset_bottom = 110.0
+texture = ExtResource("5_q07te")
+expand_mode = 1
+
+[node name="Coin" type="Label" parent="panelCoin"]
+layout_mode = 2
+offset_left = 150.0
+offset_top = 15.0
+offset_right = 380.0
+offset_bottom = 145.0
+text = "Coins: 100"
+label_settings = SubResource("LabelSettings_hmbq5")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Shop" parent="." instance=ExtResource("6_xoyv1")]
+visible = false
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_5ieib")
+}
+speed_scale = 0.15
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Control"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="Control/Panel"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -11.5
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Level Up"
+label_settings = SubResource("LabelSettings_gm8ss")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingPanel" parent="." instance=ExtResource("12_fny7g")]
+visible = false
+layout_mode = 1
+offset_left = 1710.0
+offset_top = 152.0
+offset_right = -60.0
+offset_bottom = -728.0
+
+[node name="VideoButton" parent="SettingPanel/MarginContainer/VBoxContainer/SettingButton" index="0"]
+disabled = true
+
+[node name="AudioButton" parent="SettingPanel/MarginContainer/VBoxContainer/SettingButton2" index="0"]
+visible = false
+disabled = true
+
+[node name="listbutton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 1750.0
+offset_top = 30.0
+offset_right = 1870.0
+offset_bottom = 150.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_32p26")
+theme_override_styles/hover = SubResource("StyleBoxFlat_o8qk8")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_yf1rq")
+theme_override_styles/focus = SubResource("StyleBoxFlat_wixxh")
+icon = ExtResource("11_n7myg")
+icon_alignment = 1
+expand_icon = true
+
+[node name="AudioSetting" type="Control" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("13_gh6gx")
+
+[node name="Background" type="TextureRect" parent="AudioSetting"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_oga3e")
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="AudioSetting"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="AudioSetting/CenterContainer"]
+custom_minimum_size = Vector2(512, 256)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_owvuw")
+
+[node name="MarginContainer" type="MarginContainer" parent="AudioSetting/CenterContainer/PanelContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Label" type="Label" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "The Survival"
+label_settings = SubResource("LabelSettings_edqys")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Audio" type="VBoxContainer" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio"]
+layout_mode = 2
+
+[node name="Labels" type="VBoxContainer" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Master" type="Label" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer/Labels"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Master"
+label_settings = SubResource("LabelSettings_rilyx")
+
+[node name="Music" type="Label" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer/Labels"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Music"
+label_settings = SubResource("LabelSettings_i78ty")
+
+[node name="Sound FX" type="Label" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer/Labels"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Sound Fx"
+label_settings = SubResource("LabelSettings_d23wb")
+
+[node name="Slider" type="VBoxContainer" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Master" type="HSlider" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer/Slider"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 7
+min_value = -30.0
+max_value = 0.0
+
+[node name="Music" type="HSlider" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer/Slider"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 7
+min_value = -30.0
+max_value = 0.0
+
+[node name="Sound FX" type="HSlider" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer/Slider"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 7
+size_flags_vertical = 7
+min_value = -30.0
+max_value = 0.0
+
+[node name="BackFromAudio" type="Button" parent="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_7d3mg")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_am4ns")
+theme_override_styles/hover = SubResource("StyleBoxFlat_lw3nw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_sjyf4")
+theme_override_styles/focus = SubResource("StyleBoxFlat_fbu1i")
+text = "Back"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="AudioSetting"]
+stream = ExtResource("15_kr4es")
+volume_db = 5.0
+
+[node name="VideoSetting" type="Control" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("16_48bvc")
+
+[node name="Background" type="TextureRect" parent="VideoSetting"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_oga3e")
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="VideoSetting"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="VideoSetting/CenterContainer"]
+custom_minimum_size = Vector2(512, 256)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5l8n1")
+
+[node name="MarginContainer" type="MarginContainer" parent="VideoSetting/CenterContainer/PanelContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Label" type="Label" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "The Survival"
+label_settings = SubResource("LabelSettings_06ugt")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Video" type="VBoxContainer" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Labels" type="VBoxContainer" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="FullScreen" type="Label" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Labels"]
+layout_mode = 2
+size_flags_vertical = 6
+text = "FullScreen"
+label_settings = SubResource("LabelSettings_4baha")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Borderless" type="Label" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Labels"]
+layout_mode = 2
+size_flags_vertical = 6
+text = "Borderless"
+label_settings = SubResource("LabelSettings_sn7x7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Vsync" type="Label" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Labels"]
+layout_mode = 2
+size_flags_vertical = 6
+text = "Vsync"
+label_settings = SubResource("LabelSettings_d8tn1")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Checks" type="VBoxContainer" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer"]
+layout_mode = 2
+
+[node name="FullScreen" type="CheckBox" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_6ymsl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6ymsl")
+
+[node name="Borderless" type="CheckBox" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_6ymsl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6ymsl")
+
+[node name="Vsync" type="CheckBox" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_6ymsl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6ymsl")
+
+[node name="BackFromVideo" type="Button" parent="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_7d3mg")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_43ldi")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gxsnp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ovbae")
+theme_override_styles/focus = SubResource("StyleBoxFlat_5g0xx")
+text = "Back"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="VideoSetting"]
+stream = ExtResource("15_kr4es")
+volume_db = 5.0
+
+[connection signal="pressed" from="ButtonPlay" to="." method="_on_button_play_pressed"]
+[connection signal="pressed" from="ButtonBack" to="." method="_on_button_back_pressed"]
+[connection signal="pressed" from="ButtonShop" to="." method="_on_button_shop_pressed"]
+[connection signal="value_changed" from="ProgressBar" to="." method="_on_progress_bar_value_changed"]
+[connection signal="pressed" from="listbutton" to="." method="_on_listbutton_pressed"]
+[connection signal="value_changed" from="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer/Slider/Master" to="AudioSetting" method="_on_master_value_changed"]
+[connection signal="value_changed" from="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer/Slider/Music" to="AudioSetting" method="_on_music_value_changed"]
+[connection signal="value_changed" from="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/HBoxContainer/Slider/Sound FX" to="AudioSetting" method="_on_sound_fx_value_changed"]
+[connection signal="pressed" from="AudioSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Audio/BackFromAudio" to="AudioSetting" method="_on_back_from_audio_pressed"]
+[connection signal="toggled" from="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks/FullScreen" to="VideoSetting" method="_on_full_screen_toggled"]
+[connection signal="toggled" from="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks/Borderless" to="VideoSetting" method="_on_borderless_toggled"]
+[connection signal="toggled" from="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks/Vsync" to="VideoSetting" method="_on_vsync_toggled"]
+[connection signal="pressed" from="VideoSetting/CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/BackFromVideo" to="VideoSetting" method="_on_back_from_video_pressed"]
+
+[editable path="SettingPanel"]

@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://bwcneice14lw3"]
+
+[ext_resource type="Script" path="res://scripts/Hitbox.gd" id="1_hwy0g"]
+
+[node name="HitBox" type="Area2D" groups=["attack"]]
+collision_layer = 0
+collision_mask = 0
+script = ExtResource("1_hwy0g")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 8)
+scale = Vector2(5, 8)
+
+[node name="DisableHitBoxTimer" type="Timer" parent="."]
+wait_time = 0.5
+one_shot = true
+
+[connection signal="timeout" from="DisableHitBoxTimer" to="." method="_on_disable_hit_box_timer_timeout"]

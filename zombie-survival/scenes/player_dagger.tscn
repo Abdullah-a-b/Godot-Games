@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://buuxmldr5rgxa"]
+
+[ext_resource type="Script" path="res://scripts/PlayerDagger.gd" id="1_lkq1r"]
+[ext_resource type="Texture2D" uid="uid://daos75siais36" path="res://Img/Bullet_texture.png" id="2_yxej1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_as1at"]
+size = Vector2(56, 24)
+
+[node name="PlayerDagger" type="Area2D" groups=["Projectile"]]
+collision_layer = 8
+collision_mask = 7
+monitoring = false
+script = ExtResource("1_lkq1r")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_yxej1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_as1at")
+
+[node name="VisibilityNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+rect = Rect2(-50, -50, 100, 100)
+
+[connection signal="area_entered" from="." to="." method="_on_PlayerDagger_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_PlayerDagger_body_entered"]
+[connection signal="screen_exited" from="VisibilityNotifier2D" to="." method="_on_VisibilityNotifier2D_screen_exited"]

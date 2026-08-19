@@ -1,0 +1,223 @@
+[gd_scene load_steps=16 format=3 uid="uid://dh4hxtetvgfs"]
+
+[ext_resource type="Texture2D" uid="uid://bnom3pg5nqn1l" path="res://Img/—Pngtree—blue carbon background with sport_1200848.jpg" id="1_07kca"]
+[ext_resource type="Script" path="res://scripts/video_setting.gd" id="1_hynxq"]
+[ext_resource type="FontFile" uid="uid://bswqj78s6ctgk" path="res://Addition/Down Hill.ttf" id="2_514cs"]
+[ext_resource type="FontFile" uid="uid://dcvh6e0kh4b3i" path="res://Addition/ChiKareGo2.ttf" id="3_5386d"]
+[ext_resource type="AudioStream" uid="uid://dc7bklucj8dmt" path="res://Audio/aa.mp3" id="4_nwoiv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5l8n1"]
+bg_color = Color(0.101961, 0.192157, 0.356863, 0.741176)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.345098, 0.392157, 0.698039, 1)
+border_blend = true
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+shadow_size = 22
+shadow_offset = Vector2(0, 16)
+
+[sub_resource type="LabelSettings" id="LabelSettings_06ugt"]
+font = ExtResource("2_514cs")
+font_size = 40
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(8, 8)
+
+[sub_resource type="LabelSettings" id="LabelSettings_4baha"]
+font = ExtResource("3_5386d")
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_sn7x7"]
+font = ExtResource("3_5386d")
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_d8tn1"]
+font = ExtResource("3_5386d")
+font_size = 40
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ymsl"]
+bg_color = Color(1, 0, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_43ldi"]
+bg_color = Color(0.176471, 0.337255, 0.623529, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gxsnp"]
+bg_color = Color(0.384314, 0.54902, 0.847059, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ovbae"]
+bg_color = Color(0.654902, 0.705882, 0.792157, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5g0xx"]
+bg_color = Color(0.176471, 0.337255, 0.623529, 0)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="VideoSetting" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hynxq")
+
+[node name="Background" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_07kca")
+expand_mode = 1
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="CenterContainer"]
+custom_minimum_size = Vector2(512, 256)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_5l8n1")
+
+[node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "The Survival"
+label_settings = SubResource("LabelSettings_06ugt")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Video" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Labels" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="FullScreen" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Labels"]
+layout_mode = 2
+size_flags_vertical = 6
+text = "FullScreen"
+label_settings = SubResource("LabelSettings_4baha")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Borderless" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Labels"]
+layout_mode = 2
+size_flags_vertical = 6
+text = "Borderless"
+label_settings = SubResource("LabelSettings_sn7x7")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Vsync" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Labels"]
+layout_mode = 2
+size_flags_vertical = 6
+text = "Vsync"
+label_settings = SubResource("LabelSettings_d8tn1")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Checks" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer"]
+layout_mode = 2
+
+[node name="FullScreen" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_6ymsl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6ymsl")
+
+[node name="Borderless" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_6ymsl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6ymsl")
+
+[node name="Vsync" type="CheckBox" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_6ymsl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6ymsl")
+
+[node name="BackFromVideo" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("2_514cs")
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_43ldi")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gxsnp")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ovbae")
+theme_override_styles/focus = SubResource("StyleBoxFlat_5g0xx")
+text = "Back"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_nwoiv")
+volume_db = 5.0
+
+[connection signal="toggled" from="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks/FullScreen" to="." method="_on_full_screen_toggled"]
+[connection signal="toggled" from="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks/Borderless" to="." method="_on_borderless_toggled"]
+[connection signal="toggled" from="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/HBoxContainer/Checks/Vsync" to="." method="_on_vsync_toggled"]
+[connection signal="pressed" from="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Video/BackFromVideo" to="." method="_on_back_from_video_pressed"]

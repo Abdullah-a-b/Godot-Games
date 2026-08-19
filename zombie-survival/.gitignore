@@ -1,0 +1,21 @@
+# Godot 4+ editor cache — never commit
+.godot/
+
+# Godot 3 import cache (legacy)
+.import/
+
+# Mono / C#
+.mono/
+data_*/
+
+# Exported builds
+build/
+export/
+*.exe
+*.pck
+*.apk
+*.aab
+
+# OS noise
+.DS_Store
+Thumbs.db

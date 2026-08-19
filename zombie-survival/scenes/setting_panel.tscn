@@ -1,0 +1,140 @@
+[gd_scene load_steps=11 format=3 uid="uid://mdmcurjegpqi"]
+
+[ext_resource type="Script" path="res://scripts/setting_panel.gd" id="1_wnkcm"]
+[ext_resource type="FontFile" uid="uid://bswqj78s6ctgk" path="res://Addition/Down Hill.ttf" id="2_exvlp"]
+[ext_resource type="Texture2D" uid="uid://c38pge2yk6875" path="res://Img/video.svg" id="3_lwbpf"]
+[ext_resource type="Texture2D" uid="uid://dnfmfrj2si4po" path="res://Img/audio.svg" id="4_jqkoh"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p2k2a"]
+bg_color = Color(0.168627, 0.168627, 0.168627, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="LabelSettings" id="LabelSettings_wgndn"]
+font = ExtResource("2_exvlp")
+font_size = 30
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 12
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(8, 8)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_866mm"]
+bg_color = Color(0.176471, 0.337255, 0.623529, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4tbf7"]
+bg_color = Color(0.384314, 0.54902, 0.847059, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wvtmt"]
+bg_color = Color(0.654902, 0.705882, 0.792157, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7yysr"]
+bg_color = Color(0.176471, 0.337255, 0.623529, 0)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="SettingPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1720.0
+offset_bottom = -680.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wnkcm")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_p2k2a")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 45
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 45
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+text = "Setting"
+label_settings = SubResource("LabelSettings_wgndn")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingButton" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VideoButton" type="Button" parent="MarginContainer/VBoxContainer/SettingButton"]
+layout_mode = 0
+offset_right = 120.0
+offset_bottom = 50.0
+theme_override_fonts/font = ExtResource("2_exvlp")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_866mm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4tbf7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wvtmt")
+theme_override_styles/focus = SubResource("StyleBoxFlat_7yysr")
+text = "Video
+"
+icon = ExtResource("3_lwbpf")
+expand_icon = true
+
+[node name="SettingButton2" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="AudioButton" type="Button" parent="MarginContainer/VBoxContainer/SettingButton2"]
+layout_mode = 0
+offset_right = 120.0
+offset_bottom = 50.0
+theme_override_fonts/font = ExtResource("2_exvlp")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_866mm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4tbf7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wvtmt")
+theme_override_styles/focus = SubResource("StyleBoxFlat_7yysr")
+text = "Audio"
+icon = ExtResource("4_jqkoh")
+expand_icon = true
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/SettingButton/VideoButton" to="." method="_on_video_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/SettingButton2/AudioButton" to="." method="_on_audio_button_pressed"]

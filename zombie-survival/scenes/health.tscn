@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://67117iv0hlh1"]
+
+[ext_resource type="Script" path="res://scripts/health.gd" id="1_tvsd4"]
+[ext_resource type="Texture2D" uid="uid://c1a46bce4isbe" path="res://Img/heart.png" id="2_s70sw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_no8wm"]
+size = Vector2(90, 90)
+
+[node name="health" type="Area2D" groups=["power"]]
+script = ExtResource("1_tvsd4")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.07, 0.07)
+texture = ExtResource("2_s70sw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_no8wm")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

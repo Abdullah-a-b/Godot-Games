@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item" load_steps=4 format=3 uid="uid://ex504tt8ddaq"]
+
+[ext_resource type="Script" path="res://Resources/item.gd" id="1_7t25k"]
+[ext_resource type="Texture2D" uid="uid://dv6lw078hrojq" path="res://Assets/KayKit_Adventurers_1.0_FREE/Inventory/shield_round.png" id="1_j6muk"]
+[ext_resource type="ArrayMesh" uid="uid://cmiuban631c7d" path="res://Assets/KayKit_Adventurers_1.0_FREE/Meshes/shield_round.mesh" id="1_q7x0e"]
+
+[resource]
+script = ExtResource("1_7t25k")
+name = "Round Shield"
+mesh = ExtResource("1_q7x0e")
+image = ExtResource("1_j6muk")
+inventory_slot = 1
+bone_attachment_name = "Round_Shield"

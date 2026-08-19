@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item" load_steps=4 format=3 uid="uid://bgjoepjkxnim0"]
+
+[ext_resource type="ArrayMesh" uid="uid://pd875jonovbe" path="res://Assets/KayKit_Adventurers_1.0_FREE/Meshes/sword_1handed.mesh" id="1_cdd43"]
+[ext_resource type="Texture2D" uid="uid://bd8lo46lidqyq" path="res://Assets/KayKit_Adventurers_1.0_FREE/Inventory/sword_1handed.png" id="1_et5ed"]
+[ext_resource type="Script" path="res://Resources/item.gd" id="2_poj8y"]
+
+[resource]
+script = ExtResource("2_poj8y")
+name = "One Handed Sword"
+mesh = ExtResource("1_cdd43")
+image = ExtResource("1_et5ed")
+inventory_slot = 0
+bone_attachment_name = "1H_Sword"

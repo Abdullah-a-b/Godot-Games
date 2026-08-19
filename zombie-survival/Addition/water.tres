@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://bds6810eniukr"]
+
+[ext_resource type="Shader" path="res://Addition/Water.gdshader" id="1_2dxga"]
+[ext_resource type="Texture2D" uid="uid://yy36k77nyod5" path="res://Addition/new_noise_texture_2d.tres" id="2_ruuij"]
+
+[resource]
+shader = ExtResource("1_2dxga")
+shader_parameter/scroll1 = Vector2(0.015, 0.05)
+shader_parameter/scroll2 = Vector2(-0.017, -0.05)
+shader_parameter/direction = 0.23
+shader_parameter/tone_color = Color(0.611765, 0.776471, 1, 1)
+shader_parameter/top_color = Color(1, 1, 1, 1)
+shader_parameter/light_start = 0.395
+shader_parameter/light_end = 0.664
+shader_parameter/noise1 = ExtResource("2_ruuij")
+shader_parameter/noise2 = ExtResource("2_ruuij")

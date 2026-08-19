@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://dp73xmmq2pu0v"]
+
+[ext_resource type="Script" path="res://Scripts/item_snapshots.gd" id="1_28n2w"]
+
+[node name="ItemSnapshots" type="SubViewport"]
+transparent_bg = true
+script = ExtResource("1_28n2w")
+
+[node name="Node3D" type="Node3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D"]
+
+[node name="Camera3D" type="Camera3D" parent="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.012, 0.838)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.412, 0.151, 1.089)
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.979, -0.706, 0.647)

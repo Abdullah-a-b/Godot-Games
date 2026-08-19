@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://ql1mmuefxqyy"]
+
+[ext_resource type="ArrayMesh" uid="uid://moodv3x34gy5" path="res://Assets/KayKit_Adventurers_1.0_FREE/Meshes/shield_badge.mesh" id="1_kf4go"]
+
+[node name="shield_badge" type="Node3D"]
+
+[node name="shield_badge2" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_kf4go")
+skeleton = NodePath("")

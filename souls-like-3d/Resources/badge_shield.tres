@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Item" load_steps=4 format=3 uid="uid://nh004agxjksn"]
+
+[ext_resource type="Texture2D" uid="uid://dolq67usbwbek" path="res://Assets/KayKit_Adventurers_1.0_FREE/Inventory/shield_badge.png" id="1_6spfn"]
+[ext_resource type="ArrayMesh" uid="uid://moodv3x34gy5" path="res://Assets/KayKit_Adventurers_1.0_FREE/Meshes/shield_badge.mesh" id="1_8rtnl"]
+[ext_resource type="Script" path="res://Resources/item.gd" id="2_vqhy1"]
+
+[resource]
+script = ExtResource("2_vqhy1")
+name = "Shield Badge"
+mesh = ExtResource("1_8rtnl")
+image = ExtResource("1_6spfn")
+inventory_slot = 1
+bone_attachment_name = "Badge_Shield"

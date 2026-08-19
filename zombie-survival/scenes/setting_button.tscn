@@ -1,0 +1,49 @@
+[gd_scene load_steps=6 format=3 uid="uid://dcu4s5py531hy"]
+
+[ext_resource type="FontFile" uid="uid://bswqj78s6ctgk" path="res://Addition/Down Hill.ttf" id="2_bu0qj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_866mm"]
+bg_color = Color(0.176471, 0.337255, 0.623529, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4tbf7"]
+bg_color = Color(0.384314, 0.54902, 0.847059, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wvtmt"]
+bg_color = Color(0.654902, 0.705882, 0.792157, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7yysr"]
+bg_color = Color(0.176471, 0.337255, 0.623529, 0)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="SettingButton" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 115.0
+offset_bottom = 50.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="."]
+offset_right = 115.0
+offset_bottom = 50.0
+theme_override_fonts/font = ExtResource("2_bu0qj")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_866mm")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4tbf7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_wvtmt")
+theme_override_styles/focus = SubResource("StyleBoxFlat_7yysr")

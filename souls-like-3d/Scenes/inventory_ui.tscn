@@ -1,0 +1,67 @@
+[gd_scene load_steps=6 format=3 uid="uid://cuktq22p5amci"]
+
+[ext_resource type="Script" path="res://Scripts/UI/inventory_ui.gd" id="1_u55wf"]
+[ext_resource type="PackedScene" uid="uid://wou3mq1f413i" path="res://Scenes/item_panel.tscn" id="2_qwrgx"]
+[ext_resource type="Texture2D" uid="uid://j27uy6ljrtyq" path="res://Assets/KayKit_Adventurers_1.0_FREE/Icons/RightHandIcon.png" id="3_ti4mr"]
+[ext_resource type="Texture2D" uid="uid://chekwbc1bh5iw" path="res://Assets/KayKit_Adventurers_1.0_FREE/Icons/LeftHandIcon.png" id="4_tcpg3"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j5rew"]
+bg_color = Color(0.670588, 0.588235, 0.466667, 1)
+
+[node name="InventoryUI" type="CanvasLayer"]
+script = ExtResource("1_u55wf")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="Panel" type="Panel" parent="MarginContainer"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_j5rew")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="RightHandPanel" parent="MarginContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" instance=ExtResource("2_qwrgx")]
+unique_name_in_owner = true
+layout_mode = 2
+item_text = "Right Hand"
+texture = ExtResource("3_ti4mr")
+
+[node name="LeftHandPanel" parent="MarginContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" instance=ExtResource("2_qwrgx")]
+unique_name_in_owner = true
+layout_mode = 2
+item_text = "Left Hand"
+texture = ExtResource("4_tcpg3")
+
+[node name="VSeparator" type="VSeparator" parent="MarginContainer/Panel/MarginContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer/Panel/MarginContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+columns = 5

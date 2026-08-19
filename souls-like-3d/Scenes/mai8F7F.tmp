@@ -1,0 +1,69 @@
+[gd_scene load_steps=13 format=3 uid="uid://bh30fy6ebcs7r"]
+
+[ext_resource type="PackedScene" uid="uid://bch7ptdj2by81" path="res://Scenes/player.tscn" id="1_68qy5"]
+[ext_resource type="Shader" path="res://Shaders/grid.gdshader" id="2_eehbx"]
+[ext_resource type="PackedScene" uid="uid://d0xljofjakhmf" path="res://Scenes/item_orb.tscn" id="3_ijgho"]
+[ext_resource type="Resource" uid="uid://bgjoepjkxnim0" path="res://Resources/one_handed_sword.tres" id="4_l1fum"]
+[ext_resource type="Resource" uid="uid://nh004agxjksn" path="res://Resources/shield.tres" id="5_ba3dx"]
+[ext_resource type="PackedScene" uid="uid://dp73xmmq2pu0v" path="res://Scenes/item_snapshots.tscn" id="6_y5et2"]
+[ext_resource type="ArrayMesh" uid="uid://moodv3x34gy5" path="res://Assets/KayKit_Adventurers_1.0_FREE/Meshes/shield_badge.mesh" id="7_opw7i"]
+
+[sub_resource type="Environment" id="Environment_rtb1r"]
+sdfgi_enabled = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1ydqb"]
+render_priority = 0
+shader = ExtResource("2_eehbx")
+shader_parameter/lightColor = Color(0.580392, 0.580392, 0.580392, 1)
+shader_parameter/darkColor = Color(0.309804, 0.309804, 0.309804, 1)
+shader_parameter/borderColor = Color(0.27451, 0.27451, 0.27451, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kl3oh"]
+size = Vector3(50, 1, 50)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_k4nvy"]
+size = Vector3(50, 1, 50)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_6i02x"]
+viewport_path = NodePath("Node3D/ItemSnapshots")
+
+[node name="main" type="Node"]
+
+[node name="Player" parent="." instance=ExtResource("1_68qy5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.92702, 0.5, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.817183, -0.398737, 0.416198, 0.408218, 0.109382, 0.906308, -0.406903, 0.910519, 0.0733869, -105, 376, 60)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_rtb1r")
+
+[node name="Floor" type="StaticBody3D" parent="."]
+collision_layer = 2
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor"]
+material_override = SubResource("ShaderMaterial_1ydqb")
+mesh = SubResource("BoxMesh_kl3oh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("BoxShape3D_k4nvy")
+
+[node name="ItemOrb" parent="." instance=ExtResource("3_ijgho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.5094, 1.36063, -9.25824)
+color = Color(0, 0.517647, 0, 1)
+item = ExtResource("4_l1fum")
+
+[node name="ItemOrb2" parent="." instance=ExtResource("3_ijgho")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.2713, 1.44978, -7.8355)
+color = Color(0.647059, 0, 0.137255, 1)
+item = ExtResource("5_ba3dx")
+
+[node name="Node3D" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.48821, 6.942, 0.217514)
+
+[node name="ItemSnapshots" parent="Node3D" instance=ExtResource("6_y5et2")]
+mesh_to_snapshot = ExtResource("7_opw7i")
+snapshot_name = "shield_badge"
+
+[node name="Sprite2D" type="Sprite2D" parent="Node3D"]
+texture = SubResource("ViewportTexture_6i02x")

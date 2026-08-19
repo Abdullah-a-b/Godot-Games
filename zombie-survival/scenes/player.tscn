@@ -1,0 +1,276 @@
+[gd_scene load_steps=26 format=3 uid="uid://56u6dsnsilct"]
+
+[ext_resource type="Script" path="res://scripts/Player.gd" id="1_ggyia"]
+[ext_resource type="Texture2D" uid="uid://fl3lpwkwbp06" path="res://Img/Characters.png" id="1_xbygh"]
+[ext_resource type="PackedScene" uid="uid://dgths5drpda5w" path="res://scenes/hurt_box.tscn" id="2_gvr4v"]
+[ext_resource type="PackedScene" uid="uid://bq2sqb1u1l5ve" path="res://test/test.tscn" id="3_fqom3"]
+[ext_resource type="FontFile" uid="uid://dcvh6e0kh4b3i" path="res://Addition/ChiKareGo2.ttf" id="4_p3j6d"]
+[ext_resource type="Texture2D" uid="uid://c1a46bce4isbe" path="res://Img/heart.png" id="5_ldjqa"]
+[ext_resource type="AudioStream" uid="uid://c1x87c66iylav" path="res://Audio/9mm-pistol-shoot-short-reverb-7152.mp3" id="6_kws1c"]
+[ext_resource type="AudioStream" uid="uid://ck1m03s4k3n8p" path="res://Audio/man-dying-89565.mp3" id="7_68xy7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2isfe"]
+atlas = ExtResource("1_xbygh")
+region = Rect2(1280, 1500, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03caw"]
+atlas = ExtResource("1_xbygh")
+region = Rect2(1280, 0, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3v1iy"]
+atlas = ExtResource("1_xbygh")
+region = Rect2(1280, 250, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a5022"]
+atlas = ExtResource("1_xbygh")
+region = Rect2(1280, 500, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ilbam"]
+atlas = ExtResource("1_xbygh")
+region = Rect2(1280, 750, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2le1u"]
+atlas = ExtResource("1_xbygh")
+region = Rect2(1280, 1000, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cieu6"]
+atlas = ExtResource("1_xbygh")
+region = Rect2(1280, 1250, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rflnd"]
+atlas = ExtResource("1_xbygh")
+region = Rect2(1280, 1750, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bs8ix"]
+atlas = ExtResource("1_xbygh")
+region = Rect2(1280, 2000, 256, 250)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qcblb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2isfe")
+}],
+"loop": true,
+"name": &"character1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_03caw")
+}],
+"loop": false,
+"name": &"character2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3v1iy")
+}],
+"loop": true,
+"name": &"character3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a5022")
+}],
+"loop": false,
+"name": &"character4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ilbam")
+}],
+"loop": false,
+"name": &"character5",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2le1u")
+}],
+"loop": false,
+"name": &"character6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cieu6")
+}],
+"loop": false,
+"name": &"character7",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rflnd")
+}],
+"loop": false,
+"name": &"character8",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bs8ix")
+}],
+"loop": false,
+"name": &"character9",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cfa84"]
+radius = 30.0
+height = 100.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_06nl6"]
+radius = 40.0
+height = 100.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kbkt0"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sfe65"]
+bg_color = Color(1, 0, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j0c8v"]
+bg_color = Color(0, 1, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="LabelSettings" id="LabelSettings_map5d"]
+font = ExtResource("4_p3j6d")
+font_size = 32
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xmkd1"]
+radius = 40.0
+height = 100.0
+
+[node name="Player" type="CharacterBody2D" node_paths=PackedStringArray("joystick_left", "joystick_right") groups=["Player"]]
+collision_layer = 2
+collision_mask = 13
+script = ExtResource("1_ggyia")
+joystick_left = NodePath("Test/UI/Virtual joystick left")
+joystick_right = NodePath("Test/UI/Virtual joystick right")
+
+[node name="AnimSprite" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.75, 0.75)
+sprite_frames = SubResource("SpriteFrames_qcblb")
+animation = &"character5"
+offset = Vector2(33, -6)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CapsuleShape2D_cfa84")
+
+[node name="Reload_timer" type="Timer" parent="."]
+wait_time = 0.35
+one_shot = true
+
+[node name="HitTimer" type="Timer" parent="."]
+wait_time = 0.25
+one_shot = true
+
+[node name="HurtBox" parent="." instance=ExtResource("2_gvr4v")]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" parent="HurtBox" index="0"]
+shape = SubResource("CapsuleShape2D_06nl6")
+
+[node name="Test" parent="." instance=ExtResource("3_fqom3")]
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="HealthBar" type="ProgressBar" parent="UI"]
+offset_left = 90.0
+offset_top = 10.0
+offset_right = 490.0
+offset_bottom = 70.0
+theme_override_styles/background = SubResource("StyleBoxFlat_kbkt0")
+theme_override_styles/fill = SubResource("StyleBoxFlat_sfe65")
+value = 50.0
+show_percentage = false
+
+[node name="ProgressBar" type="ProgressBar" parent="UI/HealthBar"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_kbkt0")
+theme_override_styles/fill = SubResource("StyleBoxFlat_j0c8v")
+value = 50.0
+show_percentage = false
+
+[node name="Label" type="Label" parent="UI"]
+offset_left = 90.0
+offset_top = 10.0
+offset_right = 490.0
+offset_bottom = 70.0
+label_settings = SubResource("LabelSettings_map5d")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="UI"]
+offset_top = -10.0
+offset_right = 100.0
+offset_bottom = 90.0
+texture = ExtResource("5_ldjqa")
+expand_mode = 1
+
+[node name="Shoot_point" type="Marker2D" parent="."]
+position = Vector2(98, 30)
+
+[node name="ShootSound" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("6_kws1c")
+volume_db = 3.0
+bus = &"Sound FX"
+
+[node name="DeathSound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_68xy7")
+volume_db = 10.0
+pitch_scale = 0.9
+bus = &"Sound FX"
+
+[node name="Area2D" type="Area2D" parent="." groups=["player"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CapsuleShape2D_xmkd1")
+
+[connection signal="timeout" from="HitTimer" to="." method="_on_hit_timer_timeout"]
+[connection signal="hurt" from="HurtBox" to="." method="_on_hurt_box_hurt"]
+[connection signal="value_changed" from="UI/HealthBar/ProgressBar" to="." method="_on_progress_bar_value_changed"]
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+
+[editable path="HurtBox"]
+[editable path="Test"]

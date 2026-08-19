@@ -1,0 +1,518 @@
+[gd_scene load_steps=34 format=3 uid="uid://cqtsvllpalvhi"]
+
+[ext_resource type="Script" path="res://scripts/shop.gd" id="1_v7vhx"]
+[ext_resource type="Texture2D" uid="uid://bnom3pg5nqn1l" path="res://Img/—Pngtree—blue carbon background with sport_1200848.jpg" id="2_64yp1"]
+[ext_resource type="FontFile" uid="uid://bswqj78s6ctgk" path="res://Addition/Down Hill.ttf" id="2_mnjgj"]
+[ext_resource type="Texture2D" uid="uid://fl3lpwkwbp06" path="res://Img/Characters.png" id="4_ic77v"]
+[ext_resource type="Texture2D" uid="uid://bh8yv7s2nh8vc" path="res://Img/two-coins.svg" id="5_o3835"]
+[ext_resource type="FontFile" uid="uid://dcvh6e0kh4b3i" path="res://Addition/ChiKareGo2.ttf" id="5_py62x"]
+[ext_resource type="Texture2D" uid="uid://dnqqql4oil630" path="res://Img/XP_icon.png" id="6_52n4n"]
+[ext_resource type="Texture2D" uid="uid://i0it2hcwa2t0" path="res://Img/Left.png" id="8_ijtgj"]
+[ext_resource type="Texture2D" uid="uid://cpv8i5f2xsw08" path="res://Img/Right.png" id="9_jweb8"]
+
+[sub_resource type="Animation" id="Animation_7pxxg"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -1000)]
+}
+
+[sub_resource type="Animation" id="Animation_apkv3"]
+resource_name = "TransIn"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -1000), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_nt4ae"]
+resource_name = "TransOut"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 1000)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_7oqdq"]
+_data = {
+"RESET": SubResource("Animation_7pxxg"),
+"TransIn": SubResource("Animation_apkv3"),
+"TransOut": SubResource("Animation_nt4ae")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_34ws4"]
+bg_color = Color(0.627451, 0.313726, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4s03t"]
+bg_color = Color(0.627451, 0.313726, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xwsgw"]
+bg_color = Color(0, 0.8, 0.8, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_41fxv"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2isfe"]
+atlas = ExtResource("4_ic77v")
+region = Rect2(1280, 1500, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03caw"]
+atlas = ExtResource("4_ic77v")
+region = Rect2(1280, 0, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3v1iy"]
+atlas = ExtResource("4_ic77v")
+region = Rect2(1280, 250, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a5022"]
+atlas = ExtResource("4_ic77v")
+region = Rect2(1280, 500, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ilbam"]
+atlas = ExtResource("4_ic77v")
+region = Rect2(1280, 750, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2le1u"]
+atlas = ExtResource("4_ic77v")
+region = Rect2(1280, 1000, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cieu6"]
+atlas = ExtResource("4_ic77v")
+region = Rect2(1280, 1250, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rflnd"]
+atlas = ExtResource("4_ic77v")
+region = Rect2(1280, 1750, 256, 250)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bs8ix"]
+atlas = ExtResource("4_ic77v")
+region = Rect2(1280, 2000, 256, 250)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vhb4a"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2isfe")
+}],
+"loop": true,
+"name": &"character1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_03caw")
+}],
+"loop": false,
+"name": &"character2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3v1iy")
+}],
+"loop": true,
+"name": &"character3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a5022")
+}],
+"loop": false,
+"name": &"character4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ilbam")
+}],
+"loop": false,
+"name": &"character5",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2le1u")
+}],
+"loop": false,
+"name": &"character6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cieu6")
+}],
+"loop": false,
+"name": &"character7",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rflnd")
+}],
+"loop": false,
+"name": &"character8",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bs8ix")
+}],
+"loop": false,
+"name": &"character9",
+"speed": 5.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_x64fv"]
+font = ExtResource("2_mnjgj")
+font_size = 70
+outline_size = 10
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 10
+shadow_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mopxm"]
+bg_color = Color(0.882353, 0.803922, 0, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aqlfh"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hovr0"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pp6fo"]
+bg_color = Color(0, 0.8, 0.8, 1)
+border_width_left = 6
+border_width_top = 6
+border_width_right = 6
+border_width_bottom = 6
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kfjh2"]
+bg_color = Color(0.627451, 0.313726, 0, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[node name="Shop" type="CanvasLayer"]
+process_mode = 3
+offset = Vector2(0, -1000)
+transform = Transform2D(1, 0, 0, 1, 0, -1000)
+script = ExtResource("1_v7vhx")
+
+[node name="Background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_64yp1")
+expand_mode = 1
+
+[node name="Anim" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_7oqdq")
+}
+
+[node name="Panel" type="Panel" parent="."]
+modulate = Color(1, 1, 0, 1)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -800.0
+offset_top = -400.0
+offset_right = 800.0
+offset_bottom = 400.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Close" type="Button" parent="."]
+offset_left = 250.0
+offset_top = 200.0
+offset_right = 500.0
+offset_bottom = 320.0
+theme_override_fonts/font = ExtResource("2_mnjgj")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_34ws4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4s03t")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xwsgw")
+theme_override_styles/focus = SubResource("StyleBoxFlat_41fxv")
+text = "Close"
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="AnimSprite" type="AnimatedSprite2D" parent="Control"]
+position = Vector2(950, 480)
+sprite_frames = SubResource("SpriteFrames_vhb4a")
+animation = &"character1"
+
+[node name="Shop" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 800.0
+offset_top = 200.0
+offset_right = 1100.0
+offset_bottom = 280.0
+text = "Shop"
+label_settings = SubResource("LabelSettings_x64fv")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Cost" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 650.0
+offset_top = 630.0
+offset_right = 1250.0
+offset_bottom = 710.0
+text = "Cost : "
+label_settings = SubResource("LabelSettings_x64fv")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Level" type="Label" parent="Control"]
+layout_mode = 0
+offset_left = 650.0
+offset_top = 700.0
+offset_right = 1250.0
+offset_bottom = 780.0
+text = "Level : "
+label_settings = SubResource("LabelSettings_x64fv")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="panelCoin" type="Panel" parent="Control"]
+layout_mode = 0
+offset_left = 1300.0
+offset_top = 150.0
+offset_right = 1700.0
+offset_bottom = 300.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mopxm")
+
+[node name="Panel" type="Panel" parent="Control/panelCoin"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 15.0
+offset_right = 140.0
+offset_bottom = 135.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_aqlfh")
+
+[node name="TextureRect" type="TextureRect" parent="Control/panelCoin/Panel"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 110.0
+offset_bottom = 110.0
+texture = ExtResource("5_o3835")
+expand_mode = 1
+
+[node name="Coin" type="Label" parent="Control/panelCoin"]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 15.0
+offset_right = 380.0
+offset_bottom = 145.0
+text = "Coins: 10"
+label_settings = SubResource("LabelSettings_x64fv")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="panelXP" type="Panel" parent="Control"]
+layout_mode = 0
+offset_left = 1300.0
+offset_top = 320.0
+offset_right = 1700.0
+offset_bottom = 470.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mopxm")
+
+[node name="Panel" type="Panel" parent="Control/panelXP"]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 15.0
+offset_right = 140.0
+offset_bottom = 135.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_aqlfh")
+
+[node name="TextureRect" type="TextureRect" parent="Control/panelXP/Panel"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 110.0
+offset_bottom = 110.0
+texture = ExtResource("6_52n4n")
+expand_mode = 1
+
+[node name="Current_Level" type="Label" parent="Control/panelXP"]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 40.0
+offset_right = 380.0
+offset_bottom = 120.0
+text = "Level : 1"
+label_settings = SubResource("LabelSettings_x64fv")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Prev" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 620.0
+offset_top = 450.0
+offset_right = 670.0
+offset_bottom = 485.0
+scale = Vector2(3, 3)
+theme_override_fonts/font = ExtResource("5_py62x")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_hovr0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hovr0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_hovr0")
+theme_override_styles/focus = SubResource("StyleBoxFlat_hovr0")
+icon_alignment = 1
+expand_icon = true
+
+[node name="Left" type="Sprite2D" parent="Control/Prev"]
+position = Vector2(25, 17.5)
+scale = Vector2(0.14, 0.09)
+texture = ExtResource("8_ijtgj")
+
+[node name="Next" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 1100.0
+offset_top = 450.0
+offset_right = 1150.0
+offset_bottom = 485.0
+scale = Vector2(3, 3)
+theme_override_fonts/font = ExtResource("5_py62x")
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_hovr0")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hovr0")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_hovr0")
+theme_override_styles/focus = SubResource("StyleBoxFlat_hovr0")
+
+[node name="Right" type="Sprite2D" parent="Control/Next"]
+position = Vector2(25, 17.5)
+scale = Vector2(0.14, 0.09)
+texture = ExtResource("9_jweb8")
+
+[node name="Buy" type="Button" parent="Control"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 800.0
+offset_top = 780.0
+offset_right = 1050.0
+offset_bottom = 900.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("2_mnjgj")
+theme_override_font_sizes/font_size = 60
+theme_override_styles/normal = SubResource("StyleBoxFlat_34ws4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4s03t")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_pp6fo")
+theme_override_styles/focus = SubResource("StyleBoxFlat_kfjh2")
+text = "Buy"
+
+[connection signal="animation_finished" from="Anim" to="." method="_on_anim_animation_finished"]
+[connection signal="pressed" from="Close" to="." method="_on_close_pressed"]
+[connection signal="pressed" from="Control/Prev" to="." method="_on_prev_pressed"]
+[connection signal="pressed" from="Control/Next" to="." method="_on_next_pressed"]
+[connection signal="pressed" from="Control/Buy" to="." method="_on_buy_pressed"]

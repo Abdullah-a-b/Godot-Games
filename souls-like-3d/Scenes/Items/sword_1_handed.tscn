@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://bt0nqhekjvf47"]
+
+[ext_resource type="ArrayMesh" uid="uid://pd875jonovbe" path="res://Assets/KayKit_Adventurers_1.0_FREE/Meshes/sword_1handed.mesh" id="1_1kpqf"]
+
+[node name="sword_1handed" type="Node3D"]
+
+[node name="sword_1handed2" type="MeshInstance3D" parent="."]
+mesh = ExtResource("1_1kpqf")
+skeleton = NodePath("")
